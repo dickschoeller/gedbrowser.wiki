@@ -1,6 +1,6 @@
 ## Badges
 
-> Badges, we don't need no stinkin' badges!
+> Badges? We don't need no stinking badges!
 
 [![Build Status](https://api.travis-ci.org/dickschoeller/gedbrowser.svg?branch=development)](https://travis-ci.org/dickschoeller/gedbrowser)<br/>
 [![Coverage Status](https://coveralls.io/repos/github/dickschoeller/gedbrowser/badge.svg?branch=development)](https://coveralls.io/github/dickschoeller/gedbrowser?branch=development)<br/>
