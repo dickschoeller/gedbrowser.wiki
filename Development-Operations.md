@@ -52,8 +52,11 @@ We would rather go completely to cloud based DevOps, but we continue to use this
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codeclimate-25.png) Code Climate
 
-[Code Climate](https://codeclimate.com/github/dickschoeller/gedbrowser) monitors the health of your code, 
-from your command line to the cloud, so you can fix issues sooner and ship better code, faster.
+> Code Climate monitors the health of your code, from your command line to the cloud, so you can fix issues sooner and ship better code, faster.
+
+[Code Climate](https://codeclimate.com/) is a cloud based source code analysis (SCA) system, that works using plugins for a variety of different SCA tools, including [Checkstyle](http://checkstyle.sourceforge.net/) and [PMD](https://pmd.github.io/). The analysis is directly launched through a hook to the [GitHub](https://github.com/) repository. You can look at the reports and the state of our repository [here](https://codeclimate.com/github/dickschoeller/gedbrowser). Our [configuration file](https://github.com/dickschoeller/gedbrowser/blob/development/.codeclimate.yml) contains the complete set of analyses configured in our project.
+
+[Code Climate](https://codeclimate.com/) does not have an integration with FindBugs. Because FindBugs works with byte code, it is unlikely to in the foreseeable future.
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codebeat-25.png) Codebeat
 
