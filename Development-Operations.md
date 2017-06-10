@@ -18,7 +18,7 @@ There are some automatic behaviors that are particularly nice with [Overv.io](ht
 
 There are some missing capabilities in [Overv.io](https://overv.io/). There is no connection to [GitHub releases](https://github.com/dickschoeller/gedbrowser/releases) only to [GitHub milestones](https://github.com/dickschoeller/gedbrowser/milestones). Also, whatever data that is used by [GitHub projects](https://github.com/dickschoeller/gedbrowser/projects) to manage workflow, is not visible to [Overv.io](https://overv.io/).
 
-### GitHub project boards
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/github-24.png) GitHub project boards
 
 > Project boards on GitHub help you organize and prioritize your work. You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs.
 
