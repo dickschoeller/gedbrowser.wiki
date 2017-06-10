@@ -64,19 +64,19 @@ We would rather go completely to cloud based DevOps, but we continue to use this
 
 [Codebeat](https://codebeat.co/) is an idiosyncratic static code analysis (SCA) tool. It has its own ideas about quality. But they are very useful, so we have [our own Codebeat integration](https://codebeat.co/projects/github-com-dickschoeller-gedbrowser-development) set up to make use of that analysis.
 
-### Checkstyle<a name="checkstyle"/>
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/checkstyle-24.png) Checkstyle<a name="checkstyle"/>
 
 [Checkstyle](http://checkstyle.sourceforge.net/) is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
 
 [Checkstyle](http://checkstyle.sourceforge.net/) is highly configurable and can be made to support almost any coding standard.
 
-### PMD<a name="pmd"/>
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/pmd-24.png) PMD<a name="pmd"/>
 
 [PMD](https://pmd.github.io/) is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, Salesforce.com Apex and Visualforce, PLSQL, Apache Velocity, XML, XSL.
 
 Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, Groovy, PHP, Ruby, Fortran, JavaScript, PLSQL, Apache Velocity, Scala, Objective C, Matlab, Python, Go, Swift and Salesforce.com Apex and Visualforce.
 
-### FindBugs<a name="findbugs"/>
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/findbugs-24.png) FindBugs<a name="findbugs"/>
 
 [FindBugs](http://findbugs.sourceforge.net/) is a program which uses static analysis to look for bugs in Java code.
 
