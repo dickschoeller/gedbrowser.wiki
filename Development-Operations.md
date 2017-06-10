@@ -32,9 +32,21 @@ We suspect that over time better integrations among [projects](https://github.co
 
 ## Builds
 
-### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/travis-ci-25.png) Travis CI](https://travis-ci.org/dickschoeller/gedbrowser) builds
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/travis-ci-25.png) Travis CI
 
-### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/jenkins-25.png) Jenkins](http://www.schoellerfamily.org/jenkins/) builds
+> Test and Deploy with Confidence. Easily sync your GitHub projects with Travis CI and you’ll be testing your code in minutes!
+
+[Travis-CI](https://travis-ci.org/) is a powerful, cloud based, continuous integration service.
+
+[Our Travis job](https://travis-ci.org/dickschoeller/gedbrowser) can be found here.
+
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/jenkins-25.png) Jenkins
+
+> The leading open source automation server, Jenkins provides hundreds of plugins to support building, deploying and automating any project.
+
+[Jenkins](https://jenkins-ci.org/) is a very powerful continuous-integration system. It is not, by default, cloud hosted. That means that we have to manage the build server, but it also means that we have very fine control over jobs run there.
+
+We would rather go completely to cloud based DevOps, but we continue to use this [Jenkins server](https://www.schoellerfamily.org/jenkins) to run build jobs. The results of some of our SCA tooling and testing is not readily viewable in the context of our [Travis-CI job](https://travis-ci.org/dickschoeller/gedbrowser).
 
 ## Quality
 
