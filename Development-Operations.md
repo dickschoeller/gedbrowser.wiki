@@ -1,4 +1,4 @@
-# Development Operations
+# Development Operations ([DevOps](https://en.wikipedia.org/wiki/DevOps))
 
 We are big fans of tooling to automate as many processes as can be done. Below you will find a description of
 the tools that are currently in use to manage the project and its processes.
@@ -66,21 +66,27 @@ We would rather go completely to cloud based DevOps, but we continue to use this
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/checkstyle-24.png) Checkstyle<a name="checkstyle"/>
 
-[Checkstyle](http://checkstyle.sourceforge.net/) is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
+> Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
+>
+> Checkstyle is highly configurable and can be made to support almost any coding standard.
 
-[Checkstyle](http://checkstyle.sourceforge.net/) is highly configurable and can be made to support almost any coding standard.
+We use [Checkstyle](http://checkstyle.sourceforge.net/) in several different ways, from [Eclipse](https://eclipse.org), from [Maven](https://maven.apache.org) and in [Code Climate](#codeclimate). In addition, we use a [Jenkins](#jenkins) plugin to display [Checkstyle](http://checkstyle.sourceforce.net) results from the builds.
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/pmd-24.png) PMD<a name="pmd"/>
 
-[PMD](https://pmd.github.io/) is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, Salesforce.com Apex and Visualforce, PLSQL, Apache Velocity, XML, XSL.
+> PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, Salesforce.com Apex and Visualforce, PLSQL, Apache Velocity, XML, XSL.
+>
+> Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, Groovy, PHP, Ruby, Fortran, JavaScript, PLSQL, Apache Velocity, Scala, Objective C, Matlab, Python, Go, Swift and Salesforce.com Apex and Visualforce.
 
-Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, Groovy, PHP, Ruby, Fortran, JavaScript, PLSQL, Apache Velocity, Scala, Objective C, Matlab, Python, Go, Swift and Salesforce.com Apex and Visualforce.
+We use [PMD](https://pmd.github.io/) in several different ways, from [Eclipse](https://eclipse.org), from [Maven](https://maven.apache.org) and in [Code Climate](#codeclimate). In addition, we use a [Jenkins](#jenkins) plugin to display [PMD](https://pmd.github.io/) and [CPD](https://pmd.github.io/pmd-5.7.0/usage/cpd-usage.html) results from the builds.
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/findbugs-24.png) FindBugs<a name="findbugs"/>
 
-[FindBugs](http://findbugs.sourceforge.net/) is a program which uses static analysis to look for bugs in Java code.
+> FindBugs is a program which uses static analysis to look for bugs in Java code.
+> 
+> FindBugs requires JRE (or JDK) 1.7.0 or later to run. However, it can analyze programs compiled for any version of Java, from 1.0 to 1.8.
 
-[FindBugs](http://findbugs.sourceforge.net/) requires JRE (or JDK) 1.7.0 or later to run. However, it can analyze programs compiled for any version of Java, from 1.0 to 1.8.
+We use [FindBugs](http://findbugs.sourceforge.net/).
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/versioneye-25.png) VersionEye<a name="versioneye"/>
 
