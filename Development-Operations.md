@@ -1,8 +1,24 @@
+# Development Operations
+
+We are big fans of tooling to automate as many processes as can be done. Below you will find a description of
+the tools that are currently in use to manage the project and its processes.
+
 ## Issue management
 
-### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/overvio.png) Overv.io](https://overv.io/dickschoeller/gedbrowser/) task board
+We have not settled on an issue management tool. We were using [Overv.io](https://overv.io/) before we discovered the [projects](https://github.com/dickschoeller/gedbrowser/projects) tool in GitHub. Both tools provide a task board interface to the [issues](https://github.com/dickschoeller/gedbrowser/issues) in your GitHub repository. We are currently using both. This results in some duplication of effort, but we get benefits from the different perspectives the tools bring to the task.
 
-### [GitHub Project](https://github.com/dickschoeller/gedbrowser/projects/9)
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/overvio.png) Overv.io
+
+> Agile project management for modern teamswho love GitHub.
+
+In the [Overv.io board for this project](https://overv.io/dickschoeller/gedbrowser/) you will find the issues spread across a number of identified [milestones](https://github.com/dickschoeller/gedbrowser/milestones). The columns in the task board are tied to a combination of the statuses of issues and labels on the issues. To the default set of columns, we have added the column **Blocked**.
+
+There are some automatic behaviors that are particularly nice with [Overv.io](https://overv.io/). Manual and hook operations result in adding and removing labels to identify the progress of issues. Moving an issue from 
+**New** to **In progress* in the UI adds the **In progress** label to the issue. GitHub will automatically change the status of an issue to closed when an appropriately tagged pull request is merged. [Overv.io](https://overv.io/) recognizes that change and removes the **In progress** label from the issue, moving it to the **Closed** column.
+
+There are some missing capabilities in [Overv.io](https://overv.io/). There is no connection to [GitHub releases](https://github.com/dickschoeller/gedbrowser/releases) only to [GitHub milestones](https://github.com/dickschoeller/gedbrowser/milestones). Also, whatever data that is used by [GitHub projects](https://github.com/dickschoeller/gedbrowser/projects) to manage workflow, is not visible to [Overv.io](https://overv.io/).
+
+### [Git**Hub Project](https://github.com/dickschoeller/gedbrowser/projects/9)
 
 ## Builds
 
