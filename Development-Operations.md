@@ -3,11 +3,11 @@
 We are big fans of tooling to automate as many processes as can be done. Below you will find a description of
 the tools that are currently in use to manage the project and its processes.
 
-## Issue management
+## Issue management<a name="issues"/>
 
 We have not settled on an issue management tool. We were using [Overv.io](https://overv.io/) before we discovered the [projects](https://github.com/dickschoeller/gedbrowser/projects) tool in GitHub. Both tools provide a task board interface to the [issues](https://github.com/dickschoeller/gedbrowser/issues) in your GitHub repository. We are currently using both. This results in some duplication of effort, but we get benefits from the different perspectives the tools bring to the task.
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/overvio.png) Overv.io
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/overvio.png) Overv.io<a name="overvio"/>
 
 > Agile project management for modern teams who love GitHub
 
@@ -18,7 +18,7 @@ There are some automatic behaviors that are particularly nice with [Overv.io](ht
 
 There are some missing capabilities in [Overv.io](https://overv.io/). There is no connection to [GitHub releases](https://github.com/dickschoeller/gedbrowser/releases) only to [GitHub milestones](https://github.com/dickschoeller/gedbrowser/milestones). Also, whatever data that is used by [GitHub projects](https://github.com/dickschoeller/gedbrowser/projects) to manage workflow, is not visible to [Overv.io](https://overv.io/).
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/github-24.png) GitHub project boards
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/github-24.png) GitHub project boards<a name="projectboards"/>
 
 > Project boards on GitHub help you organize and prioritize your work. You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs.
 
@@ -30,9 +30,9 @@ Major disadvantages of [GitHub project boards](https://help.github.com/articles/
 
 We suspect that over time better integrations among [projects](https://github.com/dickschoeller/gedbrowser/projects), [milestones](https://github.com/dickschoeller/gedbrowser/milestones) and [releases](https://github.com/dickschoeller/gedbrowser/releases) should occur, which would make this the killer functionality. If improved workflow automation were included, that would be even better. :smile:
 
-## Builds
+## Builds<a name="builds"/>
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/travis-ci-25.png) Travis CI
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/travis-ci-25.png) Travis CI<a name="travis-ci"/>
 
 > Test and Deploy with Confidence. Easily sync your GitHub projects with Travis CI and you’ll be testing your code in minutes!
 
@@ -40,64 +40,66 @@ We suspect that over time better integrations among [projects](https://github.co
 
 [Our Travis job](https://travis-ci.org/dickschoeller/gedbrowser) can be found here.
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/jenkins-25.png) Jenkins
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/jenkins-25.png) Jenkins<a name="jenkins"/>
 
 > The leading open source automation server, Jenkins provides hundreds of plugins to support building, deploying and automating any project.
 
 [Jenkins](https://jenkins-ci.org/) is a very powerful continuous-integration system. It is not, by default, cloud hosted. That means that we have to manage the build server, but it also means that we have very fine control over jobs run there.
 
-We would rather go completely to cloud based DevOps, but we continue to use this [Jenkins server](https://www.schoellerfamily.org/jenkins) to run build jobs. The results of some of our SCA tooling and testing is not readily viewable in the context of our [Travis-CI job](https://travis-ci.org/dickschoeller/gedbrowser).
+We would rather go completely to cloud based DevOps, but we continue to use this [Jenkins server](https://www.schoellerfamily.org/jenkins) to run build jobs. The results of some of our testing and SCA tooling, especially [FindBugs](http://findbugs.sourceforge.net/), are not readily viewable in the context of our [Travis-CI job](https://travis-ci.org/dickschoeller/gedbrowser). Those tools have very nice [graph and table views in Jenkins](https://www.schoellerfamily.org/jenkins/view/Dashboard/).
 
-## Quality
+## Quality<a name="quality"/>
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codeclimate-25.png) Code Climate
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codeclimate-25.png) Code Climate<a name="codeclimate"/>
 
 > Code Climate monitors the health of your code, from your command line to the cloud, so you can fix issues sooner and ship better code, faster.
 
-[Code Climate](https://codeclimate.com/) is a cloud based source code analysis (SCA) system, that works using plugins for a variety of different SCA tools, including [Checkstyle](http://checkstyle.sourceforge.net/) and [PMD](https://pmd.github.io/). The analysis is directly launched through a hook to the [GitHub](https://github.com/) repository. You can look at the reports and the state of our repository [here](https://codeclimate.com/github/dickschoeller/gedbrowser). Our [configuration file](https://github.com/dickschoeller/gedbrowser/blob/development/.codeclimate.yml) contains the complete set of analyses configured in our project.
+[Code Climate](https://codeclimate.com/) is a cloud based source code analysis (SCA) system, that works using plugins for a variety of different SCA tools, including [Checkstyle](#checkstyle) and [PMD](#pmd). The analysis is directly launched through a hook to the [GitHub](https://github.com/) repository. You can look at the reports and the state of our repository [here](https://codeclimate.com/github/dickschoeller/gedbrowser). Our [configuration file](https://github.com/dickschoeller/gedbrowser/blob/development/.codeclimate.yml) contains the complete set of analyses configured in our project.
 
-[Code Climate](https://codeclimate.com/) does not have an integration with FindBugs. Because FindBugs works with byte code, it is unlikely to in the foreseeable future.
+[Code Climate](https://codeclimate.com/) does not have an integration with [FindBugs](#findbugs). Because [FindBugs](#findbugs) works with byte code, it is unlikely to in the foreseeable future.
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codebeat-25.png) Codebeat
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codebeat-25.png) Codebeat<a name="codebeat"/>
 
-[Codebeat](https://codebeat.co/projects/github-com-dickschoeller-gedbrowser-development) provides automated code review and supports many programming languages. It will help you prioritize issues and identify quick wins in your web and mobile applications.
+> Codebeat provides automated code review and supports many programming languages. It will help you prioritize issues and identify quick wins in your web and mobile applications.
 
-### Checkstyle
+[Codebeat](https://codebeat.co/) is an idiosyncratic static code analysis (SCA) tool. It has its own ideas about quality. But they are very useful, so we have [our own Codebeat integration](https://codebeat.co/projects/github-com-dickschoeller-gedbrowser-development) set up to make use of that analysis.
+
+### Checkstyle<a name="checkstyle"/>
 
 [Checkstyle](http://checkstyle.sourceforge.net/) is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard.
 
 [Checkstyle](http://checkstyle.sourceforge.net/) is highly configurable and can be made to support almost any coding standard.
 
-### PMD
+### PMD<a name="pmd"/>
 
 [PMD](https://pmd.github.io/) is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, Salesforce.com Apex and Visualforce, PLSQL, Apache Velocity, XML, XSL.
 
 Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, Groovy, PHP, Ruby, Fortran, JavaScript, PLSQL, Apache Velocity, Scala, Objective C, Matlab, Python, Go, Swift and Salesforce.com Apex and Visualforce.
 
-### FindBugs
+### FindBugs<a name="findbugs"/>
 
 [FindBugs](http://findbugs.sourceforge.net/) is a program which uses static analysis to look for bugs in Java code.
 
 [FindBugs](http://findbugs.sourceforge.net/) requires JRE (or JDK) 1.7.0 or later to run. However, it can analyze programs compiled for any version of Java, from 1.0 to 1.8.
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/versioneye-25.png) VersionEye
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/versioneye-25.png) VersionEye<a name="versioneye"/>
 
 [VersionEye](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd?child=summary#tab-dependencies) notifies you about security vulnerabilities, license violations and out-dated dependencies in your Git repositories.
 
-### JUnit
+### JUnit<a name="junit"/>
 
 [JUnit](http://junit.org/junit4/) is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks.
 
-### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/coveralls-25.png) Coveralls
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/coveralls-25.png) Coveralls<a name="coveralls"/>
 
 [Coveralls](https://coveralls.io/github/dickschoeller/gedbrowser) helps you deliver code confidently by showing which parts of your code aren’t covered by your test suite.
 
-### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/saucelabs-25.png) Sauce Labs](https://saucelabs.com/open_sauce/user/dickschoeller) cross-browser testing
+### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/saucelabs-25.png) Sauce Labs](https://saucelabs.com/open_sauce/user/dickschoeller) cross-browser testing<a name="saucelabs"/>
 
 [![Build Status](https://saucelabs.com/browser-matrix/dickschoeller.svg)](https://saucelabs.com/beta/builds/171405c4427a4ee88921ca2474844e76)
 
-## Distribution
+## Distribution<a name="distribution"/>
 
-### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/nexus-25.png) OSS Nexus Repository](https://oss.sonatype.org/) Java build artifact repository
+### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/nexus-25.png) OSS Nexus Repository](https://oss.sonatype.org/) Java build artifact repository<a name="nexus"/>
 
-### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/docker-25.png) Docker Hub](https://hub.docker.com/r/dickschoeller/) docker image repository
+### [![](https://github.com/dickschoeller/gedbrowser/blob/development/images/docker-25.png) Docker Hub](https://hub.docker.com/r/dickschoeller/) docker image repository<a name="docker"/>
