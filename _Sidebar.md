@@ -5,5 +5,5 @@
 * [![Dependency Status](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd/badge.svg)](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd)
 * [![Build Status](https://saucelabs.com/buildstatus/dickschoeller)](https://saucelabs.com/open_sauce/user/dickschoeller)
 * [![Issues](https://img.shields.io/github/issues/dickschoeller/gedbrowser/.svg)](https://github.com/dickschoeller/gedbrowser/issues)
-* [Released Version](https://img.shields.io/maven-central/v/org.schoellerfamily.gedbrowser/gedbrowser.svg)
-* [License](https://img.shields.io/badge/license-Apache-blue.svg)
+* ![Released Version](https://img.shields.io/maven-central/v/org.schoellerfamily.gedbrowser/gedbrowser.svg)
+* ![License](https://img.shields.io/badge/license-Apache-blue.svg)
