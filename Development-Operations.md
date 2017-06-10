@@ -86,11 +86,17 @@ We use [PMD](https://pmd.github.io/) in several different ways, from [Eclipse](h
 > 
 > FindBugs requires JRE (or JDK) 1.7.0 or later to run. However, it can analyze programs compiled for any version of Java, from 1.0 to 1.8.
 
-We use [FindBugs](http://findbugs.sourceforge.net/).
+Much like [PMD](#pmd) and [Checkstyle](#checkstyle), we use [FindBugs](http://findbugs.sourceforge.net/) in a few different ways, from [Eclipse](https://eclipse.org), from [Maven](https://maven.apache.org) and with a [Jenkins](#jenkins) plugin to display results from the builds.
+
+It is not supported for use in [Code Climate](#codeclimate). 
+
+Of the static code analyzers that we use, [FindBugs](http://findbugs.sourceforge.net/) is the most likely to point out problems that are real, immediate bugs in the code.
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/versioneye-25.png) VersionEye<a name="versioneye"/>
 
-[VersionEye](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd?child=summary#tab-dependencies) notifies you about security vulnerabilities, license violations and out-dated dependencies in your Git repositories.
+> VersionEye notifies you about security vulnerabilities, license violations and out-dated dependencies in your Git repositories.
+
+[Our VersionEye project](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd?child=summary#tab-dependencies).
 
 ### JUnit<a name="junit"/>
 
