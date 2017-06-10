@@ -46,7 +46,7 @@ We suspect that over time better integrations among [projects](https://github.co
 
 [Jenkins](https://jenkins-ci.org/) is a very powerful continuous-integration system. It is not, by default, cloud hosted. That means that we have to manage the build server, but it also means that we have very fine control over jobs run there.
 
-We would rather go completely to cloud based DevOps, but we continue to use this [Jenkins server](https://www.schoellerfamily.org/jenkins) to run build jobs. The results of some of our testing and SCA tooling, especially [FindBugs](http://findbugs.sourceforge.net/), are not readily viewable in the context of our [Travis-CI job](https://travis-ci.org/dickschoeller/gedbrowser). Those tools have very nice [graph and table views in Jenkins](https://www.schoellerfamily.org/jenkins/view/Dashboard/).
+We would rather go completely to cloud based DevOps, but we continue to use this [Jenkins server](https://www.schoellerfamily.org/jenkins) to run build jobs. The results of some of our testing and SCA tooling, especially [FindBugs](#findbugs), are not readily viewable in the context of our [Travis-CI job](https://travis-ci.org/dickschoeller/gedbrowser). Those tools have very nice [graph and table views in Jenkins](https://www.schoellerfamily.org/jenkins/view/Dashboard/).
 
 ## Quality<a name="quality"/>
 
