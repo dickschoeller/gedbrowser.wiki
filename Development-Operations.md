@@ -98,9 +98,19 @@ Of the static code analyzers that we use, [FindBugs](http://findbugs.sourceforge
 
 [Our VersionEye project](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd?child=summary#tab-dependencies).
 
-### JUnit<a name="junit"/>
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/junit-25.png) JUnit<a name="junit"/>
 
-[JUnit](http://junit.org/junit4/) is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks.
+> JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks.
+
+All of our testing is driven with [JUnit](http://junit.org/junit4/) from [Maven](https://maven.apache.org). This includes both unit and integration tests. We currently treat [Selenium](#selenium) tests as integration tests. All others are run in the unit test phase.
+
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/selenium-25.png) Selenium<a name="selenium">
+
+> Selenium automates browsers. That's it! What you do with that power is entirely up to you. Primarily, it is for automating web applications for testing purposes, but is certainly not limited to just that. Boring web-based administration tasks can (and should!) also be automated as well.
+>
+> Selenium has the support of some of the largest browser vendors who have taken (or are taking) steps to make Selenium a native part of their browser. It is also the core technology in countless other browser automation tools, APIs and frameworks.
+
+We use [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver/) for UI automation testing.
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/coveralls-25.png) Coveralls<a name="coveralls"/>
 
