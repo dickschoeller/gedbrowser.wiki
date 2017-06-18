@@ -1,7 +1,19 @@
 # Development Operations ([DevOps](https://en.wikipedia.org/wiki/DevOps))
 
-We are big fans of tooling to automate as many processes as can be done. Below you will find a description of
-the tools that are currently in use to manage the project and its processes.
+We recently came across an article called [The Ten Commandments Of Continuous Delivery](https://technologyconversations.com/2017/03/06/the-ten-commandments-of-continuous-delivery/). We'll give the list of commandments here, but this is a "must read" to understand where you need to get to.
+
+* Thou Shalt Be Agile
+* Thou Shalt Refactor
+* Thou Shalt Educate Everyone
+* Thou Shalt Be Small
+* Thou Shalt Practice TDD
+* Thou Shalt Define Your CD Pipeline As Code
+* Thou Shalt Have a Fast Pipeline
+* Thou Shalt Consider Fixing a Failed Pipeline As Highest Priority
+* Thou Shalt Run The CD Pipeline Locally
+* Thou Shalt Commit Only To The Master Branch (Or Use Short-Lived Feature Branches)
+
+Much of the tooling described here helps to further the goals of CD.
 
 ## Issue management<a name="issues"/>
 
