@@ -70,6 +70,8 @@ We would rather go completely to cloud based DevOps, but we continue to use this
 
 [Code Climate](https://codeclimate.com/) does not have an integration with [FindBugs](#findbugs). Because [FindBugs](#findbugs) works with byte code, it is unlikely to in the foreseeable future.
 
+For more discussion of some of our choices for configuring Code Climate, 
+
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/codebeat-25.png) Codebeat<a name="codebeat"/>
 
 > Codebeat provides automated code review and supports many programming languages. It will help you prioritize issues and identify quick wins in your web and mobile applications.
