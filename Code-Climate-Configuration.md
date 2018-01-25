@@ -1,5 +1,5 @@
 # Code Climate Configuration
-Our use of code climate is described in [the configuration file]
+Our use of Code Climate is described in [the configuration file]
 (https://github.com/dickschoeller/gedbrowser/blob/development/.codeclimate.yml).
 
 ## Engines Used
