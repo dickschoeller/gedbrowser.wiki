@@ -23,12 +23,7 @@ We have not settled on an issue management tool. We were using [Overv.io](https:
 
 > Agile project management for modern teams who love GitHub
 
-In the [Overv.io board for this project](https://overv.io/dickschoeller/gedbrowser/) you will find the issues spread across a number of identified [milestones](https://github.com/dickschoeller/gedbrowser/milestones). The columns in the task board are tied to a combination of the statuses of issues and labels on the issues. To the default set of columns, we have added the column **Blocked**.
-
-There are some automatic behaviors that are particularly nice with [Overv.io](https://overv.io/). Manual and hook operations result in adding and removing labels to identify the progress of issues. Moving an issue from 
-**New** to **In progress** in the UI adds the **In progress** label to the issue. GitHub will automatically change the status of an issue to closed when an appropriately tagged pull request is merged. [Overv.io](https://overv.io/) recognizes that change and removes the **In progress** label from the issue, moving it to the **Closed** column.
-
-There are some missing capabilities in [Overv.io](https://overv.io/). There is no connection to [GitHub releases](https://github.com/dickschoeller/gedbrowser/releases) only to [GitHub milestones](https://github.com/dickschoeller/gedbrowser/milestones). Also, whatever data that is used by [GitHub projects](https://github.com/dickschoeller/gedbrowser/projects) to manage workflow, is not visible to [Overv.io](https://overv.io/).
+Unfortunately, [Overv.io](https://overv.io/) is no more. All project management is now handled using the Project, Milestone, and Release features of GitHub directly.
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/github-24.png) GitHub project boards<a name="projectboards"/>
 
