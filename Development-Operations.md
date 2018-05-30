@@ -105,7 +105,21 @@ Of the static code analyzers that we use, [FindBugs](http://findbugs.sourceforge
 
 > VersionEye notifies you about security vulnerabilities, license violations and out-dated dependencies in your Git repositories.
 
-[Our VersionEye project](https://www.versioneye.com/user/projects/58987dc1f55eb2003257f7bd?child=summary#tab-dependencies).
+Unfortunately, VersionEye is no more. We have started using Tidelift and Snyk to report on dependencies and vulnerabilities.
+
+### Tidelift<a name="tidelift"/>
+
+> Open source software you can depend on
+
+[This project at Tidelift](https://tidelift.com/repo/github/dickschoeller/gedbrowser)
+
+### Snyk<a name="snyk"/>
+
+> Our tools help you use open source without compromising security
+
+So far Snyk seems pretty good on the vulnerability reporting. There are some shortcomings in how they manage the distinctions between minor and major releases. For instance, Spring Boot had some vulnerabilities that were fixed in both the latest and 1.x builds and the latest 2.x builds. However, Snyk only seems to report that all 1.x releases are lower numbers than the 2.x version containing the fix and must be still vulnerable.
+
+[This organization's projects in Snyk](https://snyk.io/org/dickschoeller)
 
 ### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/junit-25.png) JUnit<a name="junit"/>
 
