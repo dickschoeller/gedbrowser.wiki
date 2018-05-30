@@ -107,13 +107,13 @@ Of the static code analyzers that we use, [FindBugs](http://findbugs.sourceforge
 
 Unfortunately, VersionEye is no more. We have started using Tidelift and Snyk to report on dependencies and vulnerabilities.
 
-### Tidelift<a name="tidelift"/>
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/tidelift-25.png) Tidelift<a name="tidelift"/>
 
 > Open source software you can depend on
 
 [This project at Tidelift](https://tidelift.com/repo/github/dickschoeller/gedbrowser)
 
-### Snyk<a name="snyk"/>
+### ![](https://github.com/dickschoeller/gedbrowser/blob/development/images/snyk-25.png) Snyk<a name="snyk"/>
 
 > Our tools help you use open source without compromising security
 
